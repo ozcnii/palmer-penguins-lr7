@@ -1,0 +1,11 @@
+outs:
+- hash: md5
+  path: raw_dataset.csv
+md5: 126773021b56953da85f9ffbfd522454
+frozen: true
+deps:
+- checksum: '"05950a88eb7c49b2e8f73ec9768a817b9f4c899d2f6c40ee979b87b39dc580d4"'
+  size: 15241
+  hash: md5
+  path: 
+    https://raw.githubusercontent.com/allisonhorst/palmerpenguins/156daa4301838d9fdcc5b018b29b9149bf975552/inst/extdata/penguins.csv
